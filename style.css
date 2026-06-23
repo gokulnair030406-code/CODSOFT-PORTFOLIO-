@@ -1,0 +1,138 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_0S0_cA-swSNapZVj_fFZ-4Pc6unzU45uJQ&s") no-repeat center center fixed;
+  background-size: cover;
+  color: #fff;
+}
+
+/* Navbar */
+.navbar {
+  background-color: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+}
+
+.navbar h2 {
+  color: #00bcd4;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 15px;
+  transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #00bcd4;
+}
+
+/* Hero Section */
+.hero {
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.hero-text h1 {
+  font-size: 3em;
+  color: #00bcd4;
+}
+
+.hero-text p {
+  font-size: 1.2em;
+  margin-bottom: 20px;
+}
+
+.btn {
+  background-color: #00bcd4;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #0288d1;
+  transform: scale(1.1);
+}
+
+/* Sections */
+section {
+  padding: 50px;
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.6);
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+section h2 {
+  color: #00bcd4;
+  margin-bottom: 20px;
+}
+
+/* Skills */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  background: linear-gradient(135deg, #00bcd4, #4caf50);
+  color: #fff;
+  margin: 10px;
+  padding: 12px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+ul li:hover {
+  transform: scale(1.05);
+}
+
+/* Projects */
+.project {
+  background: linear-gradient(135deg, #ff6a00, #ee0979);
+  color: #fff;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 12px;
+  max-width: 600px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease;
+}
+
+.project:hover {
+  transform: translateY(-8px);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.8);
+  color: #aaa;
+}
+
+/* Passport Photo */
+.passport-photo {
+  width: 120px;              /* passport width */
+  height: 150px;             /* passport height */
+  object-fit: cover;         /* crops neatly without distortion */
+  border-radius: 8px;        /* soft corners */
+  border: 2px solid #00bcd4; /* subtle border to match theme */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3); /* gentle shadow */
+  display: block;            /* ensures centering works */
+  margin: 20px auto;         /* centers the image horizontally */
+}
+
+
